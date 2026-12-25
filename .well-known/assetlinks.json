@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.softrime.bubble",
+      "sha256_cert_fingerprints": [
+        "44:34:B1:4C:81:5A:45:F3:38:6F:2E:BB:9A:1A:2A:3C:31:A6:45:26:80:48:EB:2C:B1:29:D8:08:61:A4:32:A1"
+      ]
+    }
+  }
+]
