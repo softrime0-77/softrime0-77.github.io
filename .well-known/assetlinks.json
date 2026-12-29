@@ -5,7 +5,8 @@
       "namespace": "android_app",
       "package_name": "com.softrime.bubble",
       "sha256_cert_fingerprints": [
-        "44:34:B1:4C:81:5A:45:F3:38:6F:2E:BB:9A:1A:2A:3C:31:A6:45:26:80:48:EB:2C:B1:29:D8:08:61:A4:32:A1"
+        "44:34:B1:4C:81:5A:45:F3:38:6F:2E:BB:9A:1A:2A:3C:31:A6:45:26:80:48:EB:2C:B1:29:D8:08:61:A4:32:A1",
+        "18:FB:32:D0:93:C8:12:DA:BA:D7:37:22:38:17:48:F9:52:DD:68:D9:68:41:4B:3A:B0:36:6F:31:61:4F:1B:66"
       ]
     }
   }
